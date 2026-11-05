@@ -1,4 +1,4 @@
-I feel each breath I take. Each breath is an effort, to inhale is harder. I almost feel chained to my bed until my the shame of not catching up to my day takes over. The pleasure of more sleep is slightly outweighed by the misery of breaking my routine. 
+I feel each breath I take. Each breath is an effort, to inhale is harder. I almost feel chained to my bed until the shame of not catching up to my day takes over. The pleasure of more sleep is slightly outweighed by the misery of breaking my routine. 
 
 Each step feels long, the door handle seems far. While opening, I dread the fact that I have to close. Each room feels like an obstacle, a challenge.
 
