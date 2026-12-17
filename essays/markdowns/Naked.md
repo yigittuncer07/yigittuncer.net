@@ -10,7 +10,7 @@ The next three hours are spent in a battle with the topic of the lecture, with m
 
 After lunch, another three hours in a lecture where I try not to drift away into thought, *try* being the key word. In the middle of it I realize I missed a submission date. I'm forgetting a lot these days. Am I well? Will the professor accept the late submission? How should I word the apology email? It's a lost cause. 
 
-After the lecture I finally go out for a breath, as I exit the doors I'm thinking about what to do when I return to my desk. I see that there is a sunset happening, so I go over to my favorite secluded spot to savor the opportunity, a place I go often to take walks and to just have some time for myself while enjoying a view of nature.
+After the lecture I finally go out for a breath, as I exit the doors I'm thinking about what to do when I return to my desk. I see that there is a sunset happening, so I go over to my favorite secluded spot to savor the view.
 
 Something changes. Nothing actually changed, but everything is different. It's quiet. Each step I take seems to be very loud. I hear the grinding of the sand between my boots and the ground. I hear birds I didn't know were there. The canvas of the trees, sky and clouds seems to be right where my head is.  
 
@@ -18,8 +18,8 @@ I seem to have forgotten about everything, and it also seems like there is nothi
 
 Worries don't really make sense. All the things I've been so hung up about, that I'm always hung up about, they just seem to be incoherent. Like a friend is talking about an issue I just really can't relate to. I just can't feel what they seem to be talking about. It's like I'm a stranger to my memories.
 
-I feel a shiver build up. It's scary to stand naked when you normally have all those clothes. The tree in front of me, it's slightly frightening. You could spend a lifetime inspecting it, so many details, so much complexity, all muddied away in our normal perception so we can function.
+I feel a shiver build up. It's scary to stand naked when you normally have all those clothes, all those stories to make it make sense. The tree in front of me, it's slightly frightening, and just as beautiful. You could spend a lifetime inspecting it, so many details, so much complexity.
 
- I was less but more. I've been awake for 9 hours but have only just now woken up. Did I even do everything or think everything I did until then? I don't feel like I had much say in it at all.
+I was less but more. I've been awake for 9 hours but have only just now woken up. Did I even do everything or think everything I did until then? I don't feel like I had much say in it at all.
 
 I then went back inside, and put my jacket made of burdens back on. It's like it never happened.
